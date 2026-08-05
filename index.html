@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K. Pavan Kumar — IT Support Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="navwrap">
+    <div class="brand"><span class="dot"></span>pavan@netops</div>
+    <nav>
+      <ul>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#project">project</a></li>
+        <li><a href="#education">education</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    </nav>
+    <button class="navtoggle mono" onclick="document.getElementById('mnav').classList.toggle('open')">menu</button>
+  </div>
+  <div id="mnav" style="display:none; padding:0 24px 16px; flex-direction:column; gap:12px;">
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="terminal">
+      <div class="term-bar">
+        <span></span><span></span><span></span>
+        <span class="term-title">status — pavan-kumar@it-support</span>
+      </div>
+      <div class="term-body" id="termBody"></div>
+    </div>
+
+    <h1 class="hero-title">K. Pavan Kumar<br><span class="accent">keeps systems online.</span></h1>
+    <p class="hero-role">// IT SUPPORT ENGINEER — NETWORKS · TROUBLESHOOTING · WEB SYSTEMS</p>
+    <p class="hero-sub">Based in Nellore, Andhra Pradesh. I install, configure, and fix — from DNS and DHCP on a live network to full-stack web apps backed by MySQL. Comfortable behind a ticket queue and behind a codebase.</p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:pavankavali99@gmail.com">→ email me</a>
+      <a class="btn btn-ghost" href="tel:+917780653028">call +91 77806 53028</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/kavalipavankumar" target="_blank" rel="noopener">linkedin ↗</a>
+    </div>
+
+    <div class="statusbar mono">
+      <div><div class="k">Location</div><div class="v">Nellore, AP</div></div>
+      <div><div class="k">Role</div><div class="v">IT Support</div></div>
+      <div><div class="k">Uptime</div><div class="v up">● Available</div></div>
+      <div><div class="k">Degree</div><div class="v">B.Tech (AI) '26</div></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head">
+      <span class="sec-index mono">01</span>
+      <h2 class="sec-title">Skills</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-node">
+        <h3>Operating Systems</h3>
+        <p>Windows administration and support, working comfort in basic Linux environments.</p>
+      </div>
+      <div class="skill-node">
+        <h3>Networking</h3>
+        <p>IP addressing, DNS, DHCP configuration, and end-to-end connectivity troubleshooting.</p>
+      </div>
+      <div class="skill-node">
+        <h3>IT Support</h3>
+        <p>Installation, configuration, and issue resolution for end-user hardware and software.</p>
+      </div>
+      <div class="skill-node">
+        <h3>Troubleshooting</h3>
+        <p>Diagnosing and resolving software faults and basic hardware issues under time pressure.</p>
+      </div>
+      <div class="skill-node">
+        <h3>Tools &amp; Stack</h3>
+        <p>MS Office, VS Code, XAMPP, Git, MySQL, and Python for scripting and automation.</p>
+      </div>
+      <div class="skill-node">
+        <h3>Collaboration</h3>
+        <p>Clear communication, structured problem-solving, and time management across teams.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head">
+      <span class="sec-index mono">02</span>
+      <h2 class="sec-title">Experience</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="ticket">
+      <div class="ticket-head">
+        <span class="ticket-id mono">#WD-2025-1017</span>
+        <span class="ticket-status">Closed — Successful</span>
+      </div>
+      <div class="ticket-body">
+        <h3>Web Development Intern</h3>
+        <div class="company">Gladxe · Bangalore · October 2025 – February 2026</div>
+        <ul>
+          <li>Built a web application with HTML, CSS, and JavaScript, connecting it to a MySQL database via XAMPP for persistent user data.</li>
+          <li>Implemented user authentication and authorization in PHP, hardening the app's security without disrupting the user experience.</li>
+          <li>Debugged front-end and back-end issues alongside the team, improving reliability and usability across devices.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="project">
+    <div class="sec-head">
+      <span class="sec-index mono">03</span>
+      <h2 class="sec-title">Project</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="project-card">
+      <div>
+        <h3 style="font-size:19px; font-weight:700;">Job Portal Web Application</h3>
+        <p style="color:var(--muted); margin-top:10px; font-size:14.5px;">A recruitment platform built end-to-end: advanced search filters, automated application tracking, and secure authentication to speed up hiring workflows for both applicants and recruiters.</p>
+        <div class="stack-row">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">PHP</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">XAMPP</span>
+        </div>
+      </div>
+      <div class="diagram">
+        <div class="flow"><b>Client</b> <span class="arrow">→</span> search & apply UI</div>
+        <div class="flow"><b>PHP layer</b> <span class="arrow">→</span> auth · tracking logic</div>
+        <div class="flow"><b>MySQL</b> <span class="arrow">→</span> user & application data</div>
+        <div class="flow"><b>XAMPP</b> <span class="arrow">→</span> local server environment</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="sec-head">
+      <span class="sec-index mono">04</span>
+      <h2 class="sec-title">Education &amp; Certifications</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="two-col">
+      <div class="edu-card">
+        <h3>B.Tech, Artificial Intelligence</h3>
+        <div class="meta">Audisankara College of Engineering and Technology · Gudur · 2026</div>
+      </div>
+      <div class="cert-list">
+        <div class="cert-item">
+          <div class="badge">IS</div>
+          <div><h4>Cybersecurity Course</h4><span>Infosys Springboard</span></div>
+        </div>
+        <div class="cert-item">
+          <div class="badge">DL</div>
+          <div><h4>Cyber Job Simulation</h4><span>Deloitte · Forage</span></div>
+        </div>
+        <div class="cert-item">
+          <div class="badge">IB</div>
+          <div><h4>Artificial Intelligence Fundamentals</h4><span>IBM</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-panel">
+      <h2>Let's fix something together.</h2>
+      <p>Open to IT support, networking, and web development roles. Reach out directly — no ticket queue required.</p>
+      <div class="contact-row">
+        <a class="btn btn-primary" href="mailto:pavankavali99@gmail.com">✉ pavankavali99@gmail.com</a>
+        <a class="btn btn-ghost" href="tel:+917780653028">📞 +91 77806 53028</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/kavalipavankumar" target="_blank" rel="noopener">in/kavalipavankumar</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> K. Pavan Kumar · Nellore, Andhra Pradesh, India · Built with HTML / CSS / JS
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
